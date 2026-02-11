@@ -42,7 +42,11 @@ A critical challenge in this lab was configuring the network binding. By default
 <img src="https://i.imgur.com/zJ31MPR.jpeg" height="80%" width="80%" alt="Ergo Server Logs showing Tor connection and successful HexChat Connection"/>
 <br />
 Upon launching the daemon, I analyzed the startup logs to verify the network topology. The logs confirm two critical security features:
+  <br />
+  <br />
 1. <b>Real IP Source:</b> The connection request originates from 10.152.152.10, which is the internal IP of the Whonix Gateway. This proves that no direct connections are bypassing the Tor tunnel.
+  <br />
+  <br />
 2. <b>Tor Awareness:</b> The tor=true flag indicates that the daemon has successfully loaded the hidden service configuration.
 <br />
 <br />
